@@ -1,0 +1,37 @@
+<head>
+    <title>GX — Reactive Lua UI for Flumi</title>
+    <icon src="https://cdn-icons-png.flaticon.com/512/1828/1828774.png" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <meta
+        name="description"
+        content="GX: a tiny reactive component framework for Flumi/Gurted"
+    />
+
+    <style>
+        /* Base */
+        body { bg-[#0f172a] text-[#e2e8f0] font-sans }
+
+        /* Simple utility bundles */
+        .wrap { max-w-[1100px] mx-auto px-6 }
+        .hero { bg-[#0b1220] rounded-xl p-8 border border-[#1f2a44] }
+        .muted { text-[#94a3b8] }
+
+        .btn { rounded px-4 py-2 cursor-pointer }
+        .btn-primary { bg-[#0ea5e9] text-[#0b1220] hover:bg-[#38bdf8] active:bg-[#0284c7] }
+        .btn-ghost { bg-[#111827] text-[#e2e8f0] hover:bg-[#1f2937] active:bg-[#0b1220] }
+
+        .card { bg-[#0b1220] rounded-xl p-4 border border-[#1f2a44] }
+        .chip { rounded-full px-2 py-0.5 text-[#67e8f9] bg-[#0b2a33] border border-[#084c5f] }
+
+        .code { bg-[#0b1220] text-[#d1fae5] rounded p-3 font-mono text-sm border border-[#1f2a44] overflow-auto max-w-[900px] mx-auto w-full }
+    </style>
+
+    <!-- GX framework then your app -->
+    <script src="gx.lua" />
+    <script src="app.lua" />
+</head>
+
+<body>
+    <!-- App root -->
+    <div id="app" style="min-h-16 wrap"></div>
+</body>
